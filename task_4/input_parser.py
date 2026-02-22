@@ -22,4 +22,5 @@ def parse_input(user_input: str) -> tuple[str, list[str]]:
         return "", []
 
     cmd, *args = user_input.split()
+
     return cmd.strip().lower(), args

@@ -28,6 +28,7 @@ def main() -> None:
     """
 
     contacts: dict[str, str] = {}
+
     print(welcome_message())
 
     while True:
@@ -39,6 +40,7 @@ def main() -> None:
             break
 
         result = execute_command(command, args, contacts)
+
         if result:  # Only print if there's a result
             print(result)
 

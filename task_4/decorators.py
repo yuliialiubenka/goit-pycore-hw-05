@@ -160,6 +160,7 @@ def colored_output(
                     return result
 
                 result_lower = result.lower()
+
                 if any(
                     word in result_lower
                     for word in [
@@ -214,6 +215,7 @@ def output_formatter(color: str = Fore.WHITE, bold: bool = False) -> Callable:
         def wrapper(*args: Any, **kwargs: Any) -> str:
             result = func(*args, **kwargs)
             style = Style.BRIGHT if bold else ""
+
             return f"{style}{color}{result}{Style.RESET_ALL}"
 
         return wrapper

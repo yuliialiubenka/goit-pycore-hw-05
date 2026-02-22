@@ -82,8 +82,10 @@ def is_valid_name(name: str) -> bool:
 
     for char in trimmed:
         is_sep = char in separators
+
         if prev_is_sep and is_sep:
             return False
+
         prev_is_sep = is_sep
 
     return True

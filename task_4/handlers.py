@@ -157,10 +157,10 @@ def show_all(contacts: dict[str, str]) -> str:
     Example:
         >>> contacts = {"Alice": "1111111111", "Bob": "2222222222"}
         >>> print(show_all(contacts))
-        Name | Phone
-        ---- | -----
+        Name  | Phone
+        ----- | -----
         Alice | 1111111111
-        Bob | 2222222222
+        Bob   | 2222222222
     """
 
     if not contacts:
@@ -215,6 +215,7 @@ def execute_command(command: str, args: list[str], contacts: dict[str, str]) -> 
 
     if command in commands:
         handler, mode = commands[command]
+
         if mode == "none":
             if args:
                 return error_unexpected_arguments(command)
